@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="es-ES">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mantro | Mantenimiento industrial y software GMAO en Madrid</title>
+  <meta name="description" content="Mantro es una empresa de Madrid de mantenimiento industrial: instrumentación, eléctrico, calibración y automatización, con software GMAO propio con QR.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.mantro.es/">
+  <meta name="theme-color" content="#0a0b0d">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Mantro">
+  <meta property="og:title" content="Mantro · Mantenimiento industrial y software GMAO en Madrid">
+  <meta property="og:description" content="Servicios técnicos de instrumentación, eléctrico, calibración y automatización, y un GMAO con QR que funciona sin conexión.">
+  <meta property="og:url" content="https://www.mantro.es/">
+  <meta property="og:image" content="https://www.mantro.es/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..700&family=Michroma&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.mantro.es/#empresa",
+        "name": "Mantro",
+        "alternateName": ["Mantro Madrid", "Mantro España", "mantro.es"],
+        "description": "Mantro es una empresa de Madrid de mantenimiento industrial (instrumentación, eléctrico, calibración y automatización) con software GMAO propio.",
+        "url": "https://www.mantro.es/",
+        "logo": "https://www.mantro.es/logo.png",
+        "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressRegion": "Comunidad de Madrid", "addressCountry": "ES" },
+        "email": "contacto@mantro.es",
+        "areaServed": { "@type": "City", "name": "Madrid" },
+        "knowsAbout": ["mantenimiento industrial", "instrumentación industrial", "calibración de instrumentos", "mantenimiento eléctrico", "automatización industrial", "GMAO"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.mantro.es/#web",
+        "url": "https://www.mantro.es/",
+        "name": "Mantro",
+        "alternateName": "Mantro · Mantenimiento industrial Madrid",
+        "inLanguage": "es-ES",
+        "publisher": { "@id": "https://www.mantro.es/#empresa" }
+      },
+      {
+        "@type": "Service",
+        "name": "Mantenimiento de instrumentación industrial",
+        "serviceType": "Mantenimiento preventivo y correctivo de instrumentación de proceso",
+        "provider": { "@id": "https://www.mantro.es/#empresa" },
+        "areaServed": { "@type": "City", "name": "Madrid" }
+      },
+      {
+        "@type": "Service",
+        "name": "Calibración y verificación de instrumentos",
+        "serviceType": "Calibración de instrumentos en las instalaciones del cliente con registro as found / as left",
+        "provider": { "@id": "https://www.mantro.es/#empresa" },
+        "areaServed": { "@type": "City", "name": "Madrid" }
+      },
+      {
+        "@type": "Service",
+        "name": "Mantenimiento eléctrico industrial",
+        "serviceType": "Mantenimiento eléctrico de instalaciones y equipos industriales",
+        "provider": { "@id": "https://www.mantro.es/#empresa" },
+        "areaServed": { "@type": "City", "name": "Madrid" }
+      },
+      {
+        "@type": "Service",
+        "name": "Automatización industrial y PLC",
+        "serviceType": "Automatización y programación de PLC",
+        "provider": { "@id": "https://www.mantro.es/#empresa" },
+        "areaServed": { "@type": "City", "name": "Madrid" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Mantro GMAO",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "GMAO / CMMS",
+        "operatingSystem": "Web, Android, iOS (aplicación web instalable)",
+        "inLanguage": "es-ES",
+        "featureList": "Ficha de equipo con código QR, avisos de avería desde el QR, órdenes de trabajo con estados, mantenimiento preventivo con avisos, registro de calibraciones as found / as left, parte en PDF con firma del cliente, uso sin conexión, exportación de datos",
+        "provider": { "@id": "https://www.mantro.es/#empresa" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es Mantro?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Mantro es una empresa de Madrid que hace mantenimiento industrial (instrumentación, mantenimiento eléctrico, calibración y automatización) para pymes y que tiene su propio software GMAO con QR que funciona sin conexión. No tiene relación con otras empresas de nombre parecido." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El software funciona sin cobertura dentro de la nave?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sí. La ficha y el historial del equipo se pueden consultar sin conexión, y las órdenes de trabajo y las fotos se guardan en el móvil y se sincronizan al volver la señal." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa en zonas ATEX donde no se puede usar el móvil?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Cada equipo puede marcarse como zona ATEX. El QR se coloca fuera de la zona y el equipo también se encuentra buscando su código, sin escanear dentro." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Tengo que instalar algo?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No hace falta tienda de aplicaciones: es una aplicación web que se abre en el navegador y se puede instalar en la pantalla de inicio del móvil." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Sois un laboratorio de calibración acreditado por ENAC?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Si tu proceso o tu auditoría exigen un certificado ENAC, te lo decimos antes de presupuestar para que sepas qué opción necesitas." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Dónde se guardan los datos?",
+            "acceptedAnswer": { "@type": "Answer", "text": "En servidores de la Unión Europea (Frankfurt). Cada empresa solo ve sus propios datos." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto cuesta?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Estamos en fase piloto. El precio depende del número de equipos y usuarios, y de si contratas también los servicios técnicos. Escríbenos y te preparamos una propuesta." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preload" as="image" type="image/webp" href="/img/hero-1.webp" fetchpriority="high">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2M14 17v3h2M17 14v2h3"/><circle cx="19.5" cy="19.5" r="1.5" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="i-qrcode" viewBox="0 0 21 21"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM11 0h1v1h-1zM12 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM14 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM14 5h1v1h-1zM20 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM9 9h1v1h-1zM19 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM17 11h1v1h-1zM20 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM8 13h1v1h-1zM10 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM0 15h1v1h-1zM6 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM20 15h1v1h-1zM0 16h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM0 17h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM6 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM14 19h1v1h-1zM20 19h1v1h-1zM0 20h1v1h-1zM1 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1z"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 13.5V21M8.6 9.6a4.8 4.8 0 0 1 6.8 0M6 7a8.5 8.5 0 0 1 12 0"/><circle cx="12" cy="13" r="1.7" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="i-ot" viewBox="0 0 24 24"><path d="M5 6v12M5 6h1.5M5 12h1.5M5 18h1.5M9.5 6H20M9.5 12H20M9.5 18H17"/><circle cx="5" cy="6" r="1.5" style="fill:var(--node);stroke:none"/><circle cx="5" cy="12" r="1.5" style="fill:var(--node);stroke:none"/><circle cx="5" cy="18" r="1.5" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 8.5V13l3 2M9.5 2.5h5M12 2.5V5"/><circle cx="12" cy="13" r="1.4" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M3.5 17a9 9 0 1 1 17 0M6 17h12"/><path d="M12 14l4-5"/><circle cx="12" cy="14" r="1.6" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="i-sign" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM15 3v4h4"/><path d="M9 16c1.4-2.2 2.4-2.2 3 0s1.4 1 2.6-.8"/><circle cx="14.8" cy="15.2" r="1.3" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="i-off" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7.1 11.5 3.3 3.3 0 0 0 7 18z"/><path d="M10 14.2l2-2 2 2M12 12.2V18"/><circle cx="12" cy="21" r="1.3" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="i-atex" viewBox="0 0 24 24"><path d="M12 2.5 20 6v6c0 4.6-3.4 8-8 9.5C7.4 20 4 16.6 4 12V6z"/><path d="M7.5 12.5h2.6l1.4-2.6 1.8 5 1.3-2.4h1.9"/><circle cx="16.5" cy="12.5" r="1.3" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="i-export" viewBox="0 0 24 24"><path d="M4 20h16M7 16.5V13M11 16.5V9M15 16.5v-5M19 16.5V6"/><circle cx="7" cy="12" r="1.4" style="fill:var(--node);stroke:none"/><circle cx="11" cy="8" r="1.4" style="fill:var(--node);stroke:none"/><circle cx="15" cy="10.5" r="1.4" style="fill:var(--node);stroke:none"/><circle cx="19" cy="5" r="1.4" style="fill:var(--node);stroke:none"/></symbol>
+      <symbol id="wm-o" viewBox="0 0 1047 781"><path fill="currentColor" fill-rule="evenodd" d="M984.5 390.5L984.2 469.8L983.1 505.7L981.4 533.8L979.0 557.6L975.9 578.6L972.2 597.5L967.7 614.7L962.5 630.6L956.6 645.3L950.0 659.0L942.7 671.7L934.6 683.5L925.8 694.5L916.2 704.8L905.7 714.3L894.5 723.1L882.4 731.2L869.4 738.7L855.4 745.6L840.4 751.8L824.3 757.4L807.0 762.4L788.2 766.8L767.9 770.5L745.5 773.8L720.7 776.4L692.6 778.4L659.5 779.8L617.1 780.7L523.5 781.0L429.9 780.7L387.5 779.8L354.4 778.4L326.3 776.4L301.5 773.8L279.1 770.5L258.8 766.8L240.0 762.4L222.7 757.4L206.6 751.8L191.6 745.6L177.6 738.7L164.6 731.2L152.5 723.1L141.3 714.3L130.8 704.8L121.2 694.5L112.4 683.5L104.3 671.7L97.0 659.0L90.4 645.3L84.5 630.6L79.3 614.7L74.8 597.5L71.1 578.6L68.0 557.6L65.6 533.8L63.9 505.7L62.8 469.8L62.5 390.5L62.8 311.2L63.9 275.3L65.6 247.2L68.0 223.4L71.1 202.4L74.8 183.5L79.3 166.3L84.5 150.4L90.4 135.7L97.0 122.0L104.3 109.3L112.4 97.5L121.2 86.5L130.8 76.2L141.3 66.7L152.5 57.9L164.6 49.8L177.6 42.3L191.6 35.4L206.6 29.2L222.7 23.6L240.0 18.6L258.8 14.2L279.1 10.5L301.5 7.2L326.3 4.6L354.4 2.6L387.5 1.2L429.9 0.3L523.5 0.0L617.1 0.3L659.5 1.2L692.6 2.6L720.7 4.6L745.5 7.2L767.9 10.5L788.2 14.2L807.0 18.6L824.3 23.6L840.4 29.2L855.4 35.4L869.4 42.3L882.4 49.8L894.5 57.9L905.7 66.7L916.2 76.2L925.8 86.5L934.6 97.5L942.7 109.3L950.0 122.0L956.6 135.7L962.5 150.4L967.7 166.3L972.2 183.5L975.9 202.4L979.0 223.4L981.4 247.2L983.1 275.3L984.2 311.2ZM889.5 390.5L889.3 490.3L888.7 520.8L887.8 542.6L886.4 560.2L884.7 575.1L882.5 588.2L880.0 599.7L877.0 610.2L873.6 619.7L869.8 628.3L865.6 636.3L860.8 643.6L855.7 650.3L850.0 656.5L843.8 662.3L837.1 667.5L829.8 672.3L821.8 676.7L813.2 680.7L803.8 684.3L793.6 687.5L782.5 690.4L770.1 692.9L756.5 695.1L741.1 696.9L723.5 698.4L702.8 699.5L677.1 700.3L641.2 700.8L523.5 701.0L405.8 700.8L369.9 700.3L344.2 699.5L323.5 698.4L305.9 696.9L290.5 695.1L276.9 692.9L264.5 690.4L253.4 687.5L243.2 684.3L233.8 680.7L225.2 676.7L217.2 672.3L209.9 667.5L203.2 662.3L197.0 656.5L191.3 650.3L186.2 643.6L181.4 636.3L177.2 628.3L173.4 619.7L170.0 610.2L167.0 599.7L164.5 588.2L162.3 575.1L160.6 560.2L159.2 542.6L158.3 520.8L157.7 490.3L157.5 390.5L157.7 290.7L158.3 260.2L159.2 238.4L160.6 220.8L162.3 205.9L164.5 192.8L167.0 181.3L170.0 170.8L173.4 161.3L177.2 152.7L181.4 144.7L186.2 137.4L191.3 130.7L197.0 124.5L203.2 118.7L209.9 113.5L217.2 108.7L225.2 104.3L233.8 100.3L243.2 96.7L253.4 93.5L264.5 90.6L276.9 88.1L290.5 85.9L305.9 84.1L323.5 82.6L344.2 81.5L369.9 80.7L405.8 80.2L523.5 80.0L641.2 80.2L677.1 80.7L702.8 81.5L723.5 82.6L741.1 84.1L756.5 85.9L770.1 88.1L782.5 90.6L793.6 93.5L803.8 96.7L813.2 100.3L821.8 104.3L829.8 108.7L837.1 113.5L843.8 118.7L850.0 124.5L855.7 130.7L860.8 137.4L865.6 144.7L869.8 152.7L873.6 161.3L877.0 170.8L880.0 181.3L882.5 192.8L884.7 205.9L886.4 220.8L887.8 238.4L888.7 260.2L889.3 290.7Z"/><path d="M644.0 192.1L560.9 419.1L526.7 446.5L484.0 424.7L486.1 380.9L620.9 180.3Z" fill="#1f55c2"/><circle cx="523.5" cy="400" r="62" fill="#1f55c2"/></symbol>
+      <filter id="steel" x="-3%" y="-10%" width="106%" height="130%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation=".6" result="height"/>
+        <feDiffuseLighting in="height" surfaceScale="1.6" diffuseConstant="1.2" lighting-color="#ffffff" result="diffuse"><feDistantLight azimuth="270" elevation="55"/></feDiffuseLighting>
+        <feBlend in="SourceGraphic" in2="diffuse" mode="multiply" result="shaded"/>
+        <feSpecularLighting in="height" surfaceScale="1.8" specularConstant=".9" specularExponent="42" lighting-color="#f2f6ff" result="spec"><feDistantLight azimuth="270" elevation="30"/></feSpecularLighting>
+        <feComposite in="shaded" in2="spec" operator="arithmetic" k1="0" k2="1" k3=".38" k4="0" result="lit"/>
+        <feComposite in="lit" in2="SourceAlpha" operator="in" result="plate"/>
+        <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="sh1"/>
+        <feOffset in="sh1" dx="0" dy="3" result="sh2"/>
+        <feFlood flood-color="#000" flood-opacity=".75"/>
+        <feComposite in2="sh2" operator="in" result="shadow"/>
+        <feMerge><feMergeNode in="shadow"/><feMergeNode in="plate"/></feMerge>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="top" id="arriba">
+    <div class="wrap top__inner">
+      <a class="brand" href="/">
+        <span class="sr-only">Mantro, inicio</span><span class="wm" aria-hidden="true">MANTR<svg class="wm__o" viewBox="0 0 1047 781" focusable="false"><use href="#wm-o"/></svg></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <ul>
+          <li><a class="nav__link" href="#servicios">Servicios</a></li>
+          <li><a class="nav__link" href="#software">Software GMAO</a></li>
+          <li><a class="nav__link" href="#como-funciona">Método</a></li>
+          <li><a class="nav__link" href="#preguntas">Preguntas</a></li>
+          <li><a class="nav__link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="top__end">
+        <a class="top__login" href="https://app.mantro.es/login">Acceder</a>
+        <a class="btn btn--mini top__cta" href="#contacto">Pide una visita</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="sheet" id="menu" role="dialog" aria-modal="true" aria-label="Menú" hidden>
+    <div class="sheet__head wrap">
+      <span class="wm" aria-hidden="true">MANTR<svg class="wm__o" viewBox="0 0 1047 781" focusable="false"><use href="#wm-o"/></svg></span>
+      <button class="sheet__close" type="button" aria-label="Cerrar menú"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+    </div>
+    <nav class="wrap sheet__nav" aria-label="Menú móvil">
+      <ul>
+        <li><a href="#servicios"><span class="num">01</span>Servicios</a></li>
+        <li><a href="#software"><span class="num">02</span>Software GMAO</a></li>
+        <li><a href="#como-funciona"><span class="num">03</span>Método</a></li>
+        <li><a href="#sectores"><span class="num">04</span>Para quién</a></li>
+        <li><a href="#preguntas"><span class="num">05</span>Preguntas</a></li>
+        <li><a href="#contacto"><span class="num">06</span>Contacto</a></li>
+      </ul>
+      <a class="btn btn--pill sheet__cta" href="#contacto">Pide una visita o una demo</a>
+      <a class="sheet__login" href="https://app.mantro.es/login">Acceder a la aplicación</a>
+    </nav>
+  </div>
+
+  <main id="contenido">
+    <section class="cover" aria-label="Mantro">
+      <div class="slides" aria-hidden="true">
+        <div class="slide is-active" data-slide><svg class="slide__svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1440" height="900" fill="#0c0e12"/><path class="dial-grid" d="M0 0V900M60 0V900M120 0V900M180 0V900M240 0V900M300 0V900M360 0V900M420 0V900M480 0V900M540 0V900M600 0V900M660 0V900M720 0V900M780 0V900M840 0V900M900 0V900M960 0V900M1020 0V900M1080 0V900M1140 0V900M1200 0V900M1260 0V900M1320 0V900M1380 0V900M1440 0V900M0 0H1440M0 60H1440M0 120H1440M0 180H1440M0 240H1440M0 300H1440M0 360H1440M0 420H1440M0 480H1440M0 540H1440M0 600H1440M0 660H1440M0 720H1440M0 780H1440M0 840H1440M0 900H1440"/><path class="dial-arc" d="M360 560A360 360 0 0 1 1080 560"/><path class="dial-band" d="M664 204A360 360 0 0 1 776 204"/><path class="dial-red" d="M1062 449A360 360 0 0 1 1080 560"/><path class="dial-ticks" d="M370 560L400 560M371 533L387 534M374 505L390 508M380 478L395 482M387 452L402 457M397 426L411 432M408 401L422 408M422 377L435 385M437 354L450 364M454 333L466 343M473 313L494 334M493 294L503 306M514 277L524 290M537 262L545 275M561 248L568 262M586 237L592 251M612 227L617 242M638 220L642 235M665 214L668 230M693 211L694 227M720 210L720 240M747 211L746 227M775 214L772 230M802 220L798 235M828 227L823 242M854 237L848 251M879 248L872 262M903 262L895 275M926 277L916 290M947 294L937 306M967 313L946 334M986 333L974 343M1003 354L990 364M1018 377L1005 385M1032 401L1018 408M1043 426L1029 432M1053 452L1038 457M1060 478L1045 482M1066 505L1050 508M1069 533L1053 534M1070 560L1040 560"/><g class="dial-needle"><path d="M720 560L720 260"/><circle cx="720" cy="560" r="16"/></g><g class="dial-wave"><polyline points="0,720 12,736 24,750 36,758 48,760 60,755 72,744 84,728 96,712 108,696 120,685 132,680 144,682 156,690 168,704 180,720 192,736 204,750 216,758 228,760 240,755 252,744 264,728 276,712 288,696 300,685 312,680 324,682 336,690 348,704 360,720 372,736 384,750 396,758 408,760 420,755 432,744 444,728 456,712 468,696 480,685 492,680 504,682 516,690 528,704 540,720 552,736 564,750 576,758 588,760 600,755 612,744 624,728 636,712 648,696 660,685 672,680 684,682 696,690 708,704 720,720 732,736 744,750 756,758 768,760 780,755 792,744 804,728 816,712 828,696 840,685 852,680 864,682 876,690 888,704 900,720 912,736 924,750 936,758 948,760 960,755 972,744 984,728 996,712 1008,696 1020,685 1032,680 1044,682 1056,690 1068,704 1080,720 1092,736 1104,750 1116,758 1128,760 1140,755 1152,744 1164,728 1176,712 1188,696 1200,685 1212,680 1224,682 1236,690 1248,704 1260,720 1272,736 1284,750 1296,758 1308,760 1320,755 1332,744 1344,728 1356,712 1368,696 1380,685 1392,680 1404,682 1416,690 1428,704 1440,720 1452,736 1464,750 1476,758 1488,760 1500,755 1512,744 1524,728 1536,712 1548,696 1560,685 1572,680 1584,682 1596,690 1608,704 1620,720 1632,736 1644,750 1656,758 1668,760 1680,755 1692,744 1704,728 1716,712 1728,696 1740,685 1752,680 1764,682 1776,690 1788,704 1800,720 1812,736 1824,750 1836,758 1848,760 1860,755 1872,744 1884,728 1896,712 1908,696 1920,685 1932,680 1944,682 1956,690 1968,704 1980,720 1992,736 2004,750 2016,758 2028,760 2040,755 2052,744 2064,728 2076,712 2088,696 2100,685 2112,680 2124,682 2136,690 2148,704 2160,720 2172,736 2184,750 2196,758 2208,760 2220,755 2232,744 2244,728 2256,712 2268,696 2280,685 2292,680 2304,682 2316,690 2328,704 2340,720 2352,736 2364,750 2376,758 2388,760 2400,755 2412,744 2424,728 2436,712 2448,696 2460,685 2472,680 2484,682 2496,690 2508,704 2520,720 2532,736 2544,750 2556,758 2568,760 2580,755 2592,744 2604,728 2616,712 2628,696 2640,685 2652,680 2664,682 2676,690 2688,704 2700,720 2712,736 2724,750 2736,758 2748,760 2760,755 2772,744 2784,728 2796,712 2808,696 2820,685 2832,680 2844,682 2856,690 2868,704 2880,720"/></g></svg><picture class="slide__photo"><source type="image/webp" srcset="/img/hero-1.webp"><img src="/img/hero-1.jpg" alt="" decoding="async" fetchpriority="high"></picture></div>
+        <div class="slide" data-slide><svg class="slide__svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="1440" height="900" fill="#0b1018"/><path class="pcb-t" d="M480 192L480 144L528 144L576 192L480 192L528 192L720 0"/><path class="pcb-t" d="M96 336L-96 336L-48 336L-48 384"/><path class="pcb-t" d="M864 864L960 864L1056 864L1248 1056L1248 1104L1104 1104L1008 1104"/><path class="pcb-t" d="M144 864L192 912L144 912L96 912L0 912"/><path class="pcb-t" d="M720 816L912 1008L720 1008L864 1152L864 1248L864 1152L1008 1152"/><path class="pcb-t" d="M768 720L768 528L816 576L1008 576L1008 720L1008 912"/><path class="pcb-t" d="M624 48L480 48L624 192L432 192"/><path class="pcb-t" d="M864 672L1008 672L1056 624L1200 624"/><path class="pcb-t" d="M960 864L1152 1056L1152 912L1344 912L1440 1008L1392 1008L1440 960"/><path class="pcb-t" d="M288 432L288 336L480 144L528 96L528 288"/><path class="pcb-t" d="M576 816L576 1008L432 1008L432 816L624 1008L624 1104"/><path class="pcb-t" d="M96 240L96 336L288 336L192 336L336 480"/><path class="pcb-t" d="M0 192L-144 192L-288 192L-288 240L-96 48L96 -144L144 -192"/><path class="pcb-t" d="M720 576L720 624L720 816L720 864"/><path class="pcb-t" d="M480 48L576 48L528 48L576 96"/><path class="pcb-t" d="M96 288L96 432L240 576L288 528L480 528L672 336L816 192"/><path class="pcb-t" d="M96 192L96 48L96 -96L192 -192"/><path class="pcb-t" d="M768 0L624 0L624 48L480 48L480 0"/><path class="pcb-t" d="M1056 384L1056 528L1056 672L1056 576L960 576L960 768"/><path class="pcb-t" d="M1104 336L912 336L960 384L1104 384L1248 240"/><path class="pcb-t" d="M288 528L288 384L336 432L336 480L336 672L336 816L336 1008"/><path class="pcb-t" d="M912 0L912 -144L912 -192L912 -240L1008 -336L1104 -432L1248 -576"/><path class="pcb-t" d="M96 576L144 528L144 432L144 528L240 528L48 528L48 432"/><path class="pcb-t" d="M912 720L912 816L960 816L960 768L864 768L960 672"/><path class="pcb-t" d="M1248 288L1344 384L1440 480L1296 480"/><path class="pcb-t" d="M384 816L384 864L384 720L576 528L480 528L384 528L336 528"/><rect class="chip" x="300" y="300" width="240" height="160" rx="6"/><path class="pins" d="M312 300v-14M312 460v14M328 300v-14M328 460v14M344 300v-14M344 460v14M360 300v-14M360 460v14M376 300v-14M376 460v14M392 300v-14M392 460v14M408 300v-14M408 460v14M424 300v-14M424 460v14M440 300v-14M440 460v14M456 300v-14M456 460v14M472 300v-14M472 460v14M488 300v-14M488 460v14M504 300v-14M504 460v14M520 300v-14M520 460v14M300 312h-14M540 312h14M300 328h-14M540 328h14M300 344h-14M540 344h14M300 360h-14M540 360h14M300 376h-14M540 376h14M300 392h-14M540 392h14M300 408h-14M540 408h14M300 424h-14M540 424h14M300 440h-14M540 440h14"/><rect class="chip" x="880" y="520" width="200" height="200" rx="6"/><path class="pins" d="M892 520v-14M892 720v14M908 520v-14M908 720v14M924 520v-14M924 720v14M940 520v-14M940 720v14M956 520v-14M956 720v14M972 520v-14M972 720v14M988 520v-14M988 720v14M1004 520v-14M1004 720v14M1020 520v-14M1020 720v14M1036 520v-14M1036 720v14M1052 520v-14M1052 720v14M880 532h-14M1080 532h14M880 548h-14M1080 548h14M880 564h-14M1080 564h14M880 580h-14M1080 580h14M880 596h-14M1080 596h14M880 612h-14M1080 612h14M880 628h-14M1080 628h14M880 644h-14M1080 644h14M880 660h-14M1080 660h14M880 676h-14M1080 676h14M880 692h-14M1080 692h14"/><rect class="chip" x="1100" y="180" width="140" height="100" rx="6"/><path class="pins" d="M1112 180v-14M1112 280v14M1128 180v-14M1128 280v14M1144 180v-14M1144 280v14M1160 180v-14M1160 280v14M1176 180v-14M1176 280v14M1192 180v-14M1192 280v14M1208 180v-14M1208 280v14M1100 192h-14M1240 192h14M1100 208h-14M1240 208h14M1100 224h-14M1240 224h14M1100 240h-14M1240 240h14M1100 256h-14M1240 256h14"/><rect class="chip" x="160" y="640" width="160" height="120" rx="6"/><path class="pins" d="M172 640v-14M172 760v14M188 640v-14M188 760v14M204 640v-14M204 760v14M220 640v-14M220 760v14M236 640v-14M236 760v14M252 640v-14M252 760v14M268 640v-14M268 760v14M284 640v-14M284 760v14M300 640v-14M300 760v14M160 652h-14M320 652h14M160 668h-14M320 668h14M160 684h-14M320 684h14M160 700h-14M320 700h14M160 716h-14M320 716h14M160 732h-14M320 732h14"/><circle class="via" cx="720" cy="0" r="5"/><circle class="via" cx="-48" cy="384" r="5"/><circle class="via" cx="1008" cy="1104" r="5"/><circle class="via" cx="0" cy="912" r="5"/><circle class="via" cx="1008" cy="1152" r="5"/><circle class="via" cx="1008" cy="912" r="5"/><circle class="via" cx="432" cy="192" r="5"/><circle class="via" cx="1200" cy="624" r="5"/><circle class="via" cx="1440" cy="960" r="5"/><circle class="via" cx="528" cy="288" r="5"/><circle class="via" cx="624" cy="1104" r="5"/><circle class="via" cx="336" cy="480" r="5"/><circle class="via" cx="144" cy="-192" r="5"/><circle class="via" cx="720" cy="864" r="5"/><circle class="via" cx="576" cy="96" r="5"/><circle class="via" cx="816" cy="192" r="5"/><circle class="via" cx="192" cy="-192" r="5"/><circle class="via" cx="480" cy="0" r="5"/><circle class="via" cx="960" cy="768" r="5"/><circle class="via" cx="1248" cy="240" r="5"/><circle class="via" cx="336" cy="1008" r="5"/><circle class="via" cx="1248" cy="-576" r="5"/><circle class="via" cx="48" cy="432" r="5"/><circle class="via" cx="960" cy="672" r="5"/><circle class="via" cx="1296" cy="480" r="5"/><circle class="via" cx="336" cy="528" r="5"/><path class="pulse" pathLength="100" style="animation-delay:0.0s" d="M480 192L480 144L528 144L576 192L480 192L528 192L720 0"/><path class="pulse" pathLength="100" style="animation-delay:0.7s" d="M96 336L-96 336L-48 336L-48 384"/><path class="pulse" pathLength="100" style="animation-delay:1.4s" d="M864 864L960 864L1056 864L1248 1056L1248 1104L1104 1104L1008 1104"/><path class="pulse" pathLength="100" style="animation-delay:2.1s" d="M144 864L192 912L144 912L96 912L0 912"/><path class="pulse" pathLength="100" style="animation-delay:2.8s" d="M720 816L912 1008L720 1008L864 1152L864 1248L864 1152L1008 1152"/><path class="pulse" pathLength="100" style="animation-delay:3.5s" d="M768 720L768 528L816 576L1008 576L1008 720L1008 912"/><path class="pulse" pathLength="100" style="animation-delay:4.2s" d="M624 48L480 48L624 192L432 192"/><path class="pulse" pathLength="100" style="animation-delay:4.9s" d="M864 672L1008 672L1056 624L1200 624"/><path class="pulse" pathLength="100" style="animation-delay:5.6s" d="M960 864L1152 1056L1152 912L1344 912L1440 1008L1392 1008L1440 960"/></svg><picture class="slide__photo"><source type="image/webp" srcset="/img/hero-2.webp"><img src="/img/hero-2.jpg" alt="" decoding="async" loading="lazy"></picture></div>
+      </div>
+      <div class="cover__shade" aria-hidden="true"></div>
+      <div class="cover__content" data-fx="out">
+        <div class="cover__mark" role="img" aria-label="Mantro"><span class="wm" aria-hidden="true">MANTR<svg class="wm__o" viewBox="0 0 1047 781" focusable="false"><use href="#wm-o"/></svg></span></div>
+        <h1 class="cover__h1">Mantro · Mantenimiento industrial y software GMAO en Madrid</h1>
+        <nav class="cover__pills" aria-label="Accesos rápidos">
+          <a class="pill-btn" href="#servicios">Servicios</a>
+          <a class="pill-btn" href="#software">Software</a>
+          <a class="pill-btn pill-btn--solid" href="#contacto">Pide una visita</a>
+        </nav>
+      </div>
+      <div class="cover__dots" role="group" aria-label="Imágenes de portada">
+        <button type="button" class="cover__dot" aria-label="Imagen 1 de 2: técnico midiendo en un cuadro eléctrico" aria-pressed="true"></button>
+        <button type="button" class="cover__dot" aria-label="Imagen 2 de 2: placa electrónica" aria-pressed="false"></button>
+      </div>
+    </section>
+
+    <section class="showcase" id="producto" aria-labelledby="producto-titulo">
+      <div class="wrap showcase__head" data-fx="out">
+        <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Buscamos empresas piloto en Madrid</p>
+        <h2 class="showcase__title reveal" id="producto-titulo">Cada equipo.<span>Bajo control.</span></h2>
+        <p class="showcase__lead reveal">Técnicos de instrumentación, eléctrico, calibración y PLC, con un software propio donde queda registrado cada trabajo.</p>
+        <p class="reveal"><a class="link-more" href="#software">Ver el software <span aria-hidden="true">›</span></a></p>
+      </div>
+      <div class="band" data-fx="grow tint">
+        <svg class="pulses" data-live viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="trace" d="M0 210H260L300 250H520"/><path class="pulse" pathLength="100" style="animation-delay:0.0s" d="M0 210H260L300 250H520"/><path class="trace" d="M1440 160H1180L1140 200H960"/><path class="pulse" pathLength="100" style="animation-delay:1.3s" d="M1440 160H1180L1140 200H960"/><path class="trace" d="M0 620H180L230 570H380"/><path class="pulse" pathLength="100" style="animation-delay:2.6s" d="M0 620H180L230 570H380"/><path class="trace" d="M1440 700H1240L1200 660H1050"/><path class="pulse" pathLength="100" style="animation-delay:3.9s" d="M1440 700H1240L1200 660H1050"/><path class="trace" d="M120 900V760L160 720H300"/><path class="pulse" pathLength="100" style="animation-delay:5.2s" d="M120 900V760L160 720H300"/><path class="trace" d="M1320 900V800L1280 760H1160"/><path class="pulse" pathLength="100" style="animation-delay:6.5s" d="M1320 900V800L1280 760H1160"/><circle class="node" cx="520" cy="250" r="3"/><circle class="node" cx="960" cy="200" r="3"/><circle class="node" cx="380" cy="570" r="3"/><circle class="node" cx="1050" cy="660" r="3"/><circle class="node" cx="300" cy="720" r="3"/><circle class="node" cx="1160" cy="760" r="3"/></svg>
+      <figure class="stage" aria-label="La aplicación Mantro: bandeja de órdenes de trabajo y ficha de un equipo en el móvil">
+        <div class="stage__glow" aria-hidden="true"></div>
+        <div class="stage__ruler" aria-hidden="true"><span class="mono">0 %</span><span class="mono">50 %</span><span class="mono">100 %</span></div>
+        <div class="stage__back">
+          <div class="browser browser--hero">
+            <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">app · órdenes de trabajo</span></div>
+            <picture><source type="image/webp" srcset="/img/app-ordenes.webp"><img src="/img/app-ordenes.jpg" width="1280" height="760" loading="lazy" decoding="async" alt="Bandeja de órdenes de trabajo en Mantro con prioridad, estado y técnico de cada orden"></picture>
+          </div>
+        </div>
+        <div class="stage__front">
+          <div class="phone">
+            <span class="phone__btn phone__btn--action" aria-hidden="true"></span>
+            <span class="phone__btn phone__btn--vol-up" aria-hidden="true"></span>
+            <span class="phone__btn phone__btn--vol-down" aria-hidden="true"></span>
+            <span class="phone__btn phone__btn--power" aria-hidden="true"></span>
+            <div class="phone__screen">
+              <div class="phone__status" aria-hidden="true">
+                <span class="phone__time">9:41</span>
+                <span class="phone__island"></span>
+                <span class="phone__icons">
+                  <svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="5" y="5.5" width="3" height="6.5" rx=".8"/><rect x="10" y="3" width="3" height="9" rx=".8"/><rect x="15" y="0" width="3" height="12" rx=".8"/></svg>
+                  <svg viewBox="0 0 16 12"><path d="M8 2.2c2.4 0 4.6.9 6.3 2.5l1.2-1.3A10.7 10.7 0 0 0 8 .4 10.7 10.7 0 0 0 .5 3.4l1.2 1.3A9 9 0 0 1 8 2.2Zm0 3.6c1.4 0 2.7.5 3.7 1.4l1.2-1.3A7.2 7.2 0 0 0 8 4a7.2 7.2 0 0 0-4.9 1.9l1.2 1.3c1-.9 2.3-1.4 3.7-1.4Zm0 3.5c.5 0 1 .2 1.3.5L8 11.6 6.7 9.8c.3-.3.8-.5 1.3-.5Z"/></svg>
+                  <svg viewBox="0 0 27 12"><rect x=".6" y=".6" width="22.8" height="10.8" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.4" y="2.4" width="17" height="7.2" rx="1.8"/><path d="M25 4v4c.9-.3 1.4-1.1 1.4-2S25.9 4.3 25 4Z" opacity=".45"/></svg>
+                </span>
+              </div>
+              <picture><source type="image/webp" srcset="/img/app-ficha-movil.webp"><img src="/img/app-ficha-movil.jpg" width="390" height="800" loading="lazy" decoding="async" alt="Ficha del compresor CMP-06 en la aplicación Mantro: estado operativo, prioridad, orden de trabajo abierta y próximo preventivo"></picture>
+              <span class="scan" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="tag-qr" aria-hidden="true">
+            <svg viewBox="0 0 21 21" shape-rendering="crispEdges"><use href="#i-qrcode"/></svg>
+            <span class="mono">CMP-06</span>
+          </div>
+          <div class="leds" aria-hidden="true">
+            <p class="leds__title mono">Estado · CMP-06</p>
+            <span class="led led--on">OK</span><span class="led">Aviso</span><span class="led led--limit">Fuera de tolerancia</span>
+          </div>
+          <div class="readout" aria-hidden="true">
+            <div class="readout__head"><span class="mono">PT-104 · Presión</span><span class="pill pill--ok">En tolerancia</span></div>
+            <svg class="inst" viewBox="0 0 240 222" role="img" aria-label="Indicador: 12,00 mA, dentro de tolerancia">
+              <defs>
+                <radialGradient id="inst-face" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#1c2028"/><stop offset=".7" stop-color="#111318"/><stop offset="1" stop-color="#0a0b0e"/></radialGradient>
+                <radialGradient id="inst-shade" cx="50%" cy="50%" r="50%"><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+                <linearGradient id="inst-bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a616b"/><stop offset=".5" stop-color="#23272e"/><stop offset="1" stop-color="#3d434c"/></linearGradient>
+                <radialGradient id="inst-cap" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#3a414b"/><stop offset="1" stop-color="#0f1115"/></radialGradient>
+              </defs>
+              <circle cx="120" cy="110" r="104" fill="url(#inst-face)"/>
+              <circle cx="120" cy="110" r="104" fill="url(#inst-shade)"/>
+              <circle cx="120" cy="110" r="105.5" fill="none" stroke="url(#inst-bezel)" stroke-width="3"/>
+              <circle cx="120" cy="110" r="103.4" fill="none" class="inst__hair"/>
+              <path class="inst__track" d="M44.22 153.75A87.5 87.5 0 1 1 195.78 153.75"/>
+              <path class="inst__band" d="M101.08 20.99A91 91 0 0 1 138.92 20.99"/>
+              <path class="inst__red" d="M210.50 119.51A91 91 0 0 1 198.81 155.50"/>
+              <path class="inst__minor" d="M41.28 147.04L46.71 144.49M38.46 140.33L44.08 138.23M36.20 133.40L41.98 131.78M34.54 126.30L40.43 125.18M33.02 111.82L39.02 111.70M33.17 104.54L39.16 104.91M33.93 97.29L39.87 98.17M35.30 90.13L41.14 91.50M39.80 76.29L45.33 78.61M42.90 69.69L48.22 72.47M46.54 63.38L51.61 66.60M50.70 57.40L55.48 61.03M60.44 46.58L64.55 50.95M65.96 41.82L69.69 46.52M71.85 37.54L75.18 42.53M78.09 33.76L80.98 39.02M91.39 27.84L93.36 33.51M98.36 25.73L99.86 31.54M105.49 24.22L106.49 30.13M112.72 23.31L113.22 29.28M127.28 23.31L126.78 29.28M134.51 24.22L133.51 30.13M141.64 25.73L140.14 31.54M148.61 27.84L146.64 33.51M161.91 33.76L159.02 39.02M168.15 37.54L164.82 42.53M174.04 41.82L170.31 46.52M179.56 46.58L175.45 50.95M189.30 57.40L184.52 61.03M193.46 63.38L188.39 66.60M197.10 69.69L191.78 72.47M200.20 76.29L194.67 78.61M204.70 90.13L198.86 91.50M206.07 97.29L200.13 98.17M206.83 104.54L200.84 104.91M206.98 111.82L200.98 111.70"/>
+              <path class="inst__major" d="M44.66 153.50L55.05 147.50M33.48 119.09L45.41 117.84M37.26 83.12L48.67 86.82M55.35 51.79L64.26 59.82M84.61 30.52L89.49 41.48M120.00 23.00L120.00 35.00M155.39 30.52L150.51 41.48M184.65 51.79L175.74 59.82M202.74 83.12L191.33 86.82"/>
+              <path class="inst__redticks" d="M206.52 119.09L194.59 117.84M205.46 126.30L199.57 125.18M203.80 133.40L198.02 131.78M201.54 140.33L195.92 138.23M198.72 147.04L193.29 144.49M195.34 153.50L184.95 147.50"/>
+              <g class="inst__nums" text-anchor="middle"><text x="64.6" y="144.6">0</text><text x="59.1" y="92.8">20</text><text x="94.0" y="54.1">40</text><text x="146.0" y="54.1">60</text><text x="180.9" y="92.8">80</text><text x="175.4" y="144.6">100</text></g>
+              <g class="inst__lcd">
+                <rect x="78" y="134" width="84" height="30" rx="3"/>
+                <text class="inst__value" x="120" y="150" text-anchor="middle">12,00</text>
+                <text class="inst__label" x="120" y="159.5" text-anchor="middle">AS LEFT · mA</text>
+              </g>
+              <g class="inst__needle">
+                <path d="M119.55 28L120.45 28L122.1 110L121.5 125L118.5 125L117.9 110Z"/>
+                <circle class="inst__weight" cx="120" cy="127" r="4.6"/>
+              </g>
+              <circle cx="120" cy="110" r="6.5" fill="url(#inst-cap)" class="inst__cap"/>
+              <circle cx="120" cy="110" r="1.6" class="inst__dot"/>
+            </svg>
+<div class="scope" data-live>
+              <svg viewBox="0 0 280 44" preserveAspectRatio="none"><path class="scope__grid" d="M0 11h280M0 22h280M0 33h280M56 0v44M112 0v44M168 0v44M224 0v44"/><g class="scope__wave"><polyline points="0,22.0 4,24.8 8,27.3 12,29.0 16,29.9 20,29.8 24,28.7 28,26.7 32,24.1 36,21.3 40,18.5 44,16.2 48,14.6 52,14.0 56,14.4 60,15.7 64,17.9 68,20.6 72,23.4 76,26.1 80,28.3 84,29.6 88,30.0 92,29.4 96,27.8 100,25.5 104,22.7 108,19.9 112,17.3 116,15.3 120,14.2 124,14.1 128,15.0 132,16.7 136,19.2 140,22.0 144,24.8 148,27.3 152,29.0 156,29.9 160,29.8 164,28.7 168,26.7 172,24.1 176,21.3 180,18.5 184,16.2 188,14.6 192,14.0 196,14.4 200,15.7 204,17.9 208,20.6 212,23.4 216,26.1 220,28.3 224,29.6 228,30.0 232,29.4 236,27.8 240,25.5 244,22.7 248,19.9 252,17.3 256,15.3 260,14.2 264,14.1 268,15.0 272,16.7 276,19.2 280,22.0 284,24.8 288,27.3 292,29.0 296,29.9 300,29.8 304,28.7 308,26.7 312,24.1 316,21.3 320,18.5 324,16.2 328,14.6 332,14.0 336,14.4 340,15.7 344,17.9 348,20.6 352,23.4 356,26.1 360,28.3 364,29.6 368,30.0 372,29.4 376,27.8 380,25.5 384,22.7 388,19.9 392,17.3 396,15.3 400,14.2 404,14.1 408,15.0 412,16.7 416,19.2 420,22.0 424,24.8 428,27.3 432,29.0 436,29.9 440,29.8 444,28.7 448,26.7 452,24.1 456,21.3 460,18.5 464,16.2 468,14.6 472,14.0 476,14.4 480,15.7 484,17.9 488,20.6 492,23.4 496,26.1 500,28.3 504,29.6 508,30.0 512,29.4 516,27.8 520,25.5 524,22.7 528,19.9 532,17.3 536,15.3 540,14.2 544,14.1 548,15.0 552,16.7 556,19.2 560,22.0"/></g></svg>
+              <p class="scope__label"><span class="mono">CH1 · señal 4–20 mA</span><span class="mono">12,00 mA</span></p>
+            </div>
+            <dl class="readout__data">
+              <div><dt>As found</dt><dd class="mono">12,06 mA</dd></div>
+              <div><dt>As left</dt><dd class="mono">12,00 mA</dd></div>
+              <div><dt>Tolerancia</dt><dd class="mono">±0,25 % span</dd></div>
+            </dl>
+          </div>
+        </div>
+        <figcaption>Capturas reales de la aplicación, con datos de demostración. Lectura de calibración: ejemplo ilustrativo.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="statement" aria-label="Lo esencial">
+      <div class="wrap">
+        <p class="statement__line reveal">Todo lo que pasa en tu planta, <span class="dim">en la ficha de cada equipo.</span></p>
+        <p class="spec__title reveal">Datos técnicos · software Mantro GMAO</p>
+        <dl class="spec reveal">
+          <div><dt>Identificación</dt><dd>Código QR por equipo; búsqueda por código sin escanear (zonas ATEX).</dd></div>
+          <div><dt>Sin cobertura</dt><dd>Ficha, historial, órdenes y fotos disponibles sin conexión; sincroniza al volver la señal.</dd></div>
+          <div><dt>Parte de trabajo</dt><dd>PDF con la firma del cliente en el móvil, guardado en el historial del equipo.</dd></div>
+          <div><dt>Calibración</dt><dd>Registro as found / as left, tolerancias, patrón usado y avisos de vencimiento.</dd></div>
+          <div><dt>Preventivo</dt><dd>Planes periódicos que generan sus órdenes de trabajo automáticamente.</dd></div>
+          <div><dt>Horas</dt><dd>Trabajo y desplazamiento registrados por separado, con componentes usados.</dd></div>
+          <div><dt>Datos</dt><dd>Servidores en la Unión Europea (Frankfurt); cada empresa solo ve sus propios datos.</dd></div>
+          <div><dt>Plataforma</dt><dd>Aplicación web instalable en el móvil y accesible desde el navegador del ordenador; exportación de datos en CSV.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="servicios" class="section">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker">/ 01 — Servicios</p>
+          <h2>Servicios técnicos industriales</h2>
+          <p class="section__intro">Trabajamos en tus instalaciones. Cada intervención queda documentada en la ficha del equipo.</p>
+        </div>
+        <div class="grid grid--4">
+          <article class="svc reveal">
+            <p class="svc__code mono">SRV-01</p>
+            <h3>Mantenimiento de instrumentación</h3>
+            <p>Mantenimiento preventivo y correctivo de instrumentación de proceso: transmisores, analizadores y lazos de medida.</p>
+            <ul class="svc__spec"><li>Transmisores</li><li>Analizadores</li><li>Lazos de medida</li></ul>
+          </article>
+          <article class="svc reveal">
+            <p class="svc__code mono">SRV-02</p>
+            <h3>Calibración de instrumentos</h3>
+            <p>Calibración y verificación en planta, con mediciones <em>as found</em> y <em>as left</em> e incertidumbre registradas, y aviso antes de que venza la siguiente.</p>
+            <ul class="svc__spec"><li>As found / As left</li><li>Incertidumbre</li><li>Aviso de vencimiento</li></ul>
+          </article>
+          <article class="svc reveal">
+            <p class="svc__code mono">SRV-03</p>
+            <h3>Mantenimiento eléctrico industrial</h3>
+            <p>Revisiones y reparaciones eléctricas de equipos e instalaciones industriales, con parte de trabajo y materiales usados.</p>
+            <ul class="svc__spec"><li>Equipos</li><li>Instalaciones</li><li>Parte y materiales</li></ul>
+          </article>
+          <article class="svc reveal">
+            <p class="svc__code mono">SRV-04</p>
+            <h3>Automatización y PLC</h3>
+            <p>Automatización y programación de PLC por proyecto o como soporte, con la documentación asociada a cada equipo.</p>
+            <ul class="svc__spec"><li>Por proyecto</li><li>Soporte</li><li>Documentación</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="software" class="section section--dark blueprint has-traces">
+      <svg class="pulses pulses--section" data-live viewBox="0 0 1440 2334" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false"><path class="trace" d="M0 300H60L96 336V760L72 784V1100"/><path class="pulse" pathLength="100" style="animation-delay:0.0s" d="M0 300H60L96 336V760L72 784V1100"/><path class="trace" d="M1440 220H1380L1350 250V620L1376 646V980"/><path class="pulse" pathLength="100" style="animation-delay:1.3s" d="M1440 220H1380L1350 250V620L1376 646V980"/><path class="trace pulses__in" d="M1440 330H1300L1270 300H1100L1080 320H960"/><path class="pulse pulses__in" pathLength="100" style="animation-delay:2.6s" d="M1440 330H1300L1270 300H1100L1080 320H960"/><path class="trace" d="M0 1300H40L84 1344V1700L110 1726V2100"/><path class="pulse" pathLength="100" style="animation-delay:3.9s" d="M0 1300H40L84 1344V1700L110 1726V2100"/><path class="trace pulses__in" d="M1440 1190H1250L1230 1170H880L860 1190H560"/><path class="pulse pulses__in" pathLength="100" style="animation-delay:5.2s" d="M1440 1190H1250L1230 1170H880L860 1190H560"/><path class="trace" d="M1440 1420H1400L1360 1460V1800L1384 1824V2200"/><path class="pulse" pathLength="100" style="animation-delay:6.5s" d="M1440 1420H1400L1360 1460V1800L1384 1824V2200"/><circle class="node" cx="96" cy="336" r="3"/><circle class="node" cx="72" cy="784" r="3"/><circle class="node" cx="72" cy="1100" r="3"/><circle class="node" cx="1350" cy="250" r="3"/><circle class="node" cx="1376" cy="646" r="3"/><circle class="node" cx="1376" cy="980" r="3"/><circle class="node pulses__in" cx="1270" cy="300" r="3"/><circle class="node pulses__in" cx="1080" cy="320" r="3"/><circle class="node pulses__in" cx="960" cy="320" r="3"/><circle class="node" cx="84" cy="1344" r="3"/><circle class="node" cx="110" cy="1726" r="3"/><circle class="node" cx="110" cy="2100" r="3"/><circle class="node pulses__in" cx="1230" cy="1170" r="3"/><circle class="node pulses__in" cx="860" cy="1190" r="3"/><circle class="node pulses__in" cx="560" cy="1190" r="3"/><circle class="node" cx="1360" cy="1460" r="3"/><circle class="node" cx="1384" cy="1824" r="3"/><circle class="node" cx="1384" cy="2200" r="3"/></svg>
+      <div class="wrap">
+        <div class="divider" aria-hidden="true"><svg viewBox="0 0 1200 24" preserveAspectRatio="xMidYMid meet"><path class="trace" d="M0 12H420L432 4H560L572 12H780L792 20H900L912 12H1200"/><path class="pulse" data-live pathLength="100" d="M0 12H420L432 4H560L572 12H780L792 20H900L912 12H1200"/><circle class="node" cx="420" cy="12" r="3"/><circle class="node" cx="572" cy="12" r="3"/><circle class="node" cx="792" cy="20" r="3"/><circle class="node" cx="912" cy="12" r="3"/></svg></div>
+        <div class="section__head reveal">
+          <p class="kicker">/ 02 — Software</p>
+          <h2>Software GMAO pensado para el técnico en planta</h2>
+          <p class="section__intro">Un GMAO (CMMS) sencillo para pymes: lo justo para encontrar el historial en segundos y cerrar el parte en minutos.</p>
+        </div>
+
+        <figure class="screens" data-fx="grow tint">
+          <div class="browser">
+            <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">app · órdenes de trabajo</span></div>
+            <picture><source type="image/webp" srcset="/img/app-ordenes.webp"><img src="/img/app-ordenes.jpg" width="1280" height="760" loading="lazy" alt="Bandeja de órdenes de trabajo en Mantro con prioridad, estado, técnico y vencimiento de cada orden"></picture>
+          </div>
+          <div class="browser browser--back">
+            <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">app · preventivo</span></div>
+            <picture><source type="image/webp" srcset="/img/app-preventivo.webp"><img src="/img/app-preventivo.jpg" width="1280" height="760" loading="lazy" alt="Planes de mantenimiento preventivo en Mantro con periodicidad, próxima fecha y orden generada"></picture>
+          </div>
+          <figcaption>Capturas reales de la aplicación, con datos de demostración.</figcaption>
+        </figure>
+
+        <div class="console reveal" data-live aria-label="Ejemplo de ficha de equipo y sincronización">
+          <div class="console__pane">
+            <p class="console__bar"><span class="mono">ficha_equipo.json</span><span class="mono">ejemplo · datos de demostración</span></p>
+<pre class="console__code mono"><code>{
+  <span class="k">"codigo"</span>: <span class="v">"CMP-06"</span>,
+  <span class="k">"equipo"</span>: <span class="v">"Compresor de tornillo 37 kW"</span>,
+  <span class="k">"ubicacion"</span>: <span class="v">"Centro Alcalá › Planta 1 › Sala de compresores"</span>,
+  <span class="k">"estado"</span>: <span class="v">"operativa"</span>,
+  <span class="k">"qr"</span>: <span class="v">"W2LN7VC9QH"</span>,
+  <span class="k">"ot_abierta"</span>: <span class="v">"OT-2026-0039"</span>,
+  <span class="k">"proximo_preventivo"</span>: <span class="v">"2026-11-30"</span>,
+  <span class="k">"historial"</span>: [<span class="v">"partes PDF firmados"</span>, <span class="v">"fotos"</span>, <span class="v">"documentos"</span>]
+}</code></pre>
+          </div>
+          <div class="console__pane">
+            <p class="console__bar"><span class="mono">sincronización</span><span class="mono">sin cobertura → con señal</span></p>
+            <ol class="sync">
+              <li><span class="sync__dot sync__dot--off"></span><span class="mono">OFFLINE</span>Cambios guardados en el móvil</li>
+              <li><span class="sync__dot"></span><span class="mono">OT-2026-0039</span>Estado → en curso</li>
+              <li><span class="sync__dot"></span><span class="mono">CMP-06</span>Foto adjunta a la orden</li>
+              <li><span class="sync__dot"></span><span class="mono">PDF</span>Parte firmado por el cliente</li>
+              <li><span class="sync__dot sync__dot--on"></span><span class="mono">ONLINE</span>Sincronizado con la nube (UE)</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="grid grid--3 features">
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-qr"/></svg>
+            <h3>Ficha de equipo con QR</h3>
+            <p>Cada activo tiene su QR. Al escanearlo se abre la ficha con datos, documentos, averías, preventivos y calibraciones.</p>
+          </article>
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg>
+            <h3>Avisos de avería desde el QR</h3>
+            <p>Quien detecta el problema lo comunica desde el propio equipo, con descripción y foto.</p>
+          </article>
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ot"/></svg>
+            <h3>Órdenes de trabajo</h3>
+            <p>Estados claros, responsable, prioridad, horas de trabajo y de desplazamiento por separado, y componentes usados.</p>
+          </article>
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cal"/></svg>
+            <h3>Mantenimiento preventivo</h3>
+            <p>Planes periódicos con avisos de próximos vencimientos para que ninguna revisión se pase de fecha.</p>
+          </article>
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gauge"/></svg>
+            <h3>Calibraciones</h3>
+            <p>Registro <em>as found</em> / <em>as left</em>, tolerancias, patrón usado y alertas de vencimiento.</p>
+          </article>
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sign"/></svg>
+            <h3>Parte en PDF con firma</h3>
+            <p>El cliente firma en el móvil y el parte queda en PDF en el historial del equipo.</p>
+          </article>
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-off"/></svg>
+            <h3>Funciona sin conexión</h3>
+            <p>Para naves con poca cobertura: consulta, trabaja y sincroniza cuando vuelva la señal.</p>
+          </article>
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-atex"/></svg>
+            <h3>Zonas ATEX</h3>
+            <p>QR fuera de la zona y búsqueda por código de equipo, sin usar el móvil dentro.</p>
+          </article>
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-export"/></svg>
+            <h3>Informes y exportación</h3>
+            <p>Órdenes abiertas, atrasadas y próximas, y exportación de datos cuando la necesites.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker">/ 03 — Método</p>
+          <h2>Cómo funciona</h2>
+          <p class="section__intro">Cinco pasos, del inventario de tu planta al historial de cada equipo.</p>
+        </div>
+        <ol class="timeline reveal">
+          <li><span class="num">01</span><strong>Inventario</strong>Nos pasas tu lista de máquinas e instrumentos o hacemos una visita para levantarla.</li>
+          <li><span class="num">02</span><strong>Alta y QR</strong>Damos de alta cada equipo con su ubicación y documentos, y colocamos su código QR.</li>
+          <li><span class="num">03</span><strong>Planes</strong>Configuramos los preventivos y las fechas de calibración.</li>
+          <li><span class="num">04</span><strong>Avisos</strong>Ante una avería, se escanea el QR y se crea el aviso con foto.</li>
+          <li><span class="num">05</span><strong>Historial</strong>El técnico cierra el trabajo con causa, solución y materiales, y todo queda en la ficha del equipo.</li>
+        </ol>
+
+        <div class="deliver reveal" data-fx="parallax">
+          <div>
+            <p class="kicker">Entregable de cada intervención</p>
+            <h3>Lo que te queda después de cada visita</h3>
+            <p>Un registro que puedes enseñar en una auditoría interna o a tu cliente, no una hoja suelta.</p>
+          </div>
+          <ul class="checks">
+            <li>Causa, solución y componentes usados</li>
+            <li>Horas de trabajo y de desplazamiento por separado</li>
+            <li>Mediciones <em>as found</em> / <em>as left</em> en calibraciones</li>
+            <li>Firma del cliente en el móvil</li>
+            <li>Parte en PDF guardado en el historial del equipo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="sectores" class="section section--paper has-traces">
+      <svg class="pulses pulses--section pulses--paper" data-live viewBox="0 0 1440 674" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false"><path class="trace" d="M1440 120H1300L1270 150V330L1240 360H1130"/><path class="pulse" pathLength="100" style="animation-delay:0.0s" d="M1440 120H1300L1270 150V330L1240 360H1130"/><path class="trace" d="M1440 470H1360L1330 500V600L1300 630H1180"/><path class="pulse" pathLength="100" style="animation-delay:1.3s" d="M1440 470H1360L1330 500V600L1300 630H1180"/><path class="trace" d="M1200 0V60L1230 90H1340"/><path class="pulse" pathLength="100" style="animation-delay:2.6s" d="M1200 0V60L1230 90H1340"/><path class="trace" d="M0 520H70L100 550V674"/><path class="pulse" pathLength="100" style="animation-delay:3.9s" d="M0 520H70L100 550V674"/><path class="trace" d="M0 90H90L110 110V150"/><path class="pulse" pathLength="100" style="animation-delay:5.2s" d="M0 90H90L110 110V150"/><circle class="node" cx="1270" cy="150" r="3"/><circle class="node" cx="1240" cy="360" r="3"/><circle class="node" cx="1130" cy="360" r="3"/><circle class="node" cx="1330" cy="500" r="3"/><circle class="node" cx="1180" cy="630" r="3"/><circle class="node" cx="1230" cy="90" r="3"/><circle class="node" cx="1340" cy="90" r="3"/><circle class="node" cx="100" cy="550" r="3"/><circle class="node" cx="110" cy="150" r="3"/></svg>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker">/ 04 — Para quién</p>
+          <h2>Para quién es</h2>
+          <p class="section__intro">Pequeñas y medianas industrias de la Comunidad de Madrid con maquinaria e instrumentos que hoy llevan el mantenimiento en papel o en Excel, o que necesitan un apoyo técnico externo.</p>
+        </div>
+        <ul class="chips reveal">
+          <li>Plantas de producción</li>
+          <li>Industria de proceso</li>
+          <li>Talleres y fabricación</li>
+          <li>Empresas de servicios de mantenimiento</li>
+          <li>Responsables de mantenimiento y calidad</li>
+        </ul>
+        <p class="pilot"><span class="dot" aria-hidden="true"></span>Buscamos empresas piloto en la Comunidad de Madrid.</p>
+      </div>
+    </section>
+
+    <section id="preguntas" class="section">
+      <div class="wrap faq">
+        <div class="section__head reveal">
+          <p class="kicker">/ 05 — Preguntas</p>
+          <h2>Preguntas frecuentes</h2>
+          <p class="section__intro">Lo que nos suelen preguntar los responsables de mantenimiento antes de empezar.</p>
+        </div>
+        <div class="faq__list reveal">
+          <details>
+            <summary>¿Qué es Mantro?</summary>
+            <p>Mantro es una empresa de Madrid que hace mantenimiento industrial (instrumentación, mantenimiento eléctrico, calibración y automatización) para pymes y que tiene su propio software GMAO con QR que funciona sin conexión. No tiene relación con otras empresas de nombre parecido.</p>
+          </details>
+          <details>
+            <summary>¿El software funciona sin cobertura dentro de la nave?</summary>
+            <p>Sí. La ficha y el historial del equipo se pueden consultar sin conexión, y las órdenes de trabajo y las fotos se guardan en el móvil y se sincronizan al volver la señal.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa en zonas ATEX donde no se puede usar el móvil?</summary>
+            <p>Cada equipo puede marcarse como zona ATEX. El QR se coloca fuera de la zona y el equipo también se encuentra buscando su código, sin escanear dentro.</p>
+          </details>
+          <details>
+            <summary>¿Tengo que instalar algo?</summary>
+            <p>No hace falta tienda de aplicaciones: es una aplicación web que se abre en el navegador y se puede instalar en la pantalla de inicio del móvil.</p>
+          </details>
+          <details>
+            <summary>¿Sois un laboratorio de calibración acreditado por ENAC?</summary>
+            <p>No. Si tu proceso o tu auditoría exigen un certificado ENAC, te lo decimos antes de presupuestar para que sepas qué opción necesitas.</p>
+          </details>
+          <details>
+            <summary>¿Dónde se guardan los datos?</summary>
+            <p>En servidores de la Unión Europea (Frankfurt). Cada empresa solo ve sus propios datos.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto cuesta?</summary>
+            <p>Estamos en fase piloto. El precio depende del número de equipos y usuarios, y de si contratas también los servicios técnicos. Escríbenos y te preparamos una propuesta.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section--dark blueprint cta">
+      <div class="wrap"><div class="divider" aria-hidden="true"><svg viewBox="0 0 1200 24" preserveAspectRatio="xMidYMid meet"><path class="trace" d="M0 12H420L432 4H560L572 12H780L792 20H900L912 12H1200"/><path class="pulse" data-live pathLength="100" d="M0 12H420L432 4H560L572 12H780L792 20H900L912 12H1200"/><circle class="node" cx="420" cy="12" r="3"/><circle class="node" cx="572" cy="12" r="3"/><circle class="node" cx="792" cy="20" r="3"/><circle class="node" cx="912" cy="12" r="3"/></svg></div></div>
+      <div class="wrap cta__grid">
+        <div>
+          <p class="kicker">/ 06 — Contacto</p>
+          <h2>Cuéntanos qué necesitas</h2>
+          <p class="section__intro">Una visita técnica, una calibración o una demo del software. Te respondemos por correo.</p>
+          <ul class="checks checks--dark">
+            <li>Visita técnica en la Comunidad de Madrid</li>
+            <li>Demo del software con tus propios equipos</li>
+            <li>Propuesta según número de equipos y servicios</li>
+          </ul>
+        </div>
+        <form class="form" id="form-contacto" action="mailto:contacto@mantro.es" method="post" enctype="text/plain" data-endpoint="">
+          <label>Nombre <input name="nombre" autocomplete="name" required></label>
+          <label>Empresa <input name="empresa" autocomplete="organization"></label>
+          <label>Correo <input name="correo" type="email" autocomplete="email" required></label>
+          <label>¿Qué necesitas?
+            <select name="interes">
+              <option>Demo del software GMAO</option>
+              <option>Calibración de instrumentos</option>
+              <option>Mantenimiento de instrumentación o eléctrico</option>
+              <option>Automatización / PLC</option>
+              <option>Ser empresa piloto</option>
+            </select>
+          </label>
+          <label>Mensaje <textarea name="mensaje" rows="4" maxlength="3800"></textarea></label>
+          <!-- Trampa para bots: invisible y fuera del orden de tabulación; una persona nunca la rellena. -->
+          <div class="form__hp" aria-hidden="true"><label>Web <input name="web" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn" type="submit"><span class="form__label">Enviar por correo</span> <span aria-hidden="true">→</span></button>
+          <p class="form__error" role="alert" hidden>No hemos podido enviarlo. Se ha abierto tu programa de correo con el mensaje preparado; si no se abre, escríbenos a <a href="mailto:contacto@mantro.es">contacto@mantro.es</a>.</p>
+          <p class="form__ok" role="status" hidden>Listo: se ha abierto tu programa de correo con el mensaje preparado. Si no se abre, escríbenos a <a href="mailto:contacto@mantro.es">contacto@mantro.es</a>.</p>
+          <p class="note">Se abrirá tu programa de correo con el mensaje preparado. También puedes escribir a <a href="mailto:contacto@mantro.es">contacto@mantro.es</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <p class="brand brand--foot"><span class="sr-only">Mantro</span><span class="wm" aria-hidden="true">MANTR<svg class="wm__o" viewBox="0 0 1047 781" focusable="false"><use href="#wm-o"/></svg></span></p>
+      <p>Mantenimiento industrial y software GMAO · Madrid</p>
+      <p><a href="mailto:contacto@mantro.es">contacto@mantro.es</a></p>
+      <p><a href="https://app.mantro.es/login">Acceder a la aplicación</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Formulario de contacto: a la Edge Function si hay CONTACT_ENDPOINT; si no (o si falla), prepara un correo.
+    var form = document.getElementById('form-contacto');
+    var endpoint = form.getAttribute('data-endpoint');
+    var btn = form.querySelector('button[type=submit]'), label = form.querySelector('.form__label');
+    var ok = form.querySelector('.form__ok'), err = form.querySelector('.form__error');
+    if (endpoint) {
+      label.textContent = 'Enviar';
+      ok.textContent = 'Recibido. Te contestamos en un día laborable.';
+      err.innerHTML = 'No hemos podido enviarlo. Inténtalo de nuevo en unos minutos o escríbenos a <a href="mailto:contacto@mantro.es">contacto@mantro.es</a>.';
+      form.querySelector('.note').innerHTML = 'También puedes escribirnos a <a href="mailto:contacto@mantro.es">contacto@mantro.es</a>.';
+    }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target;
+      if (!f.checkValidity()) { f.classList.add('was-validated'); f.reportValidity(); return; }
+      var cuerpo = ['Nombre: ' + f.nombre.value, 'Empresa: ' + f.empresa.value, 'Correo: ' + f.correo.value, 'Interés: ' + f.interes.value, '', f.mensaje.value].join('\n');
+      function porCorreo() {
+        window.location.href = 'mailto:contacto@mantro.es?subject=' + encodeURIComponent('Contacto web: ' + f.interes.value) + '&body=' + encodeURIComponent(cuerpo);
+      }
+      if (!endpoint) { porCorreo(); ok.hidden = false; return; }
+      // Con CONTACT_ENDPOINT: se envía a la Edge Function public-contact; si falla, se avisa en el formulario sin abrir el programa de correo.
+      btn.disabled = true; f.setAttribute('aria-busy', 'true'); label.textContent = 'Enviando…';
+      ok.hidden = true; err.hidden = true;
+      fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nombre: f.nombre.value.trim(),
+          empresa: f.empresa.value.trim() || null,
+          email: f.correo.value.trim(),
+          mensaje: ('Interés: ' + f.interes.value + '\n\n' + f.mensaje.value.trim()).trim(),
+          origen: 'landing',
+          web: f.web.value
+        })
+      }).then(function (r) {
+        if (!r.ok) throw new Error(String(r.status));
+        f.reset(); f.classList.remove('was-validated'); ok.hidden = false; label.textContent = 'Enviado';
+      }).catch(function () {
+        err.hidden = false; label.textContent = 'Enviar';
+      }).then(function () {
+        btn.disabled = false; f.removeAttribute('aria-busy');
+      });
+    });
+
+    // Cabecera: fondo al hacer scroll, sección activa y menú móvil accesible.
+    (function () {
+      var top = document.querySelector('.top');
+      function onScroll() { top.classList.toggle('is-scrolled', window.scrollY > 8); }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      var links = document.querySelectorAll('.nav__link');
+      if ('IntersectionObserver' in window) {
+        var map = {};
+        links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            links.forEach(function (a) { a.classList.remove('is-active'); a.removeAttribute('aria-current'); });
+            var a = map[e.target.id];
+            if (a) { a.classList.add('is-active'); a.setAttribute('aria-current', 'location'); }
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
+      }
+
+      var btn = document.querySelector('.menu-btn');
+      var sheet = document.getElementById('menu');
+      var closeBtn = sheet.querySelector('.sheet__close');
+      function focusables() { return sheet.querySelectorAll('a[href], button'); }
+      function open() {
+        sheet.hidden = false;
+        requestAnimationFrame(function () { sheet.classList.add('is-open'); });
+        btn.setAttribute('aria-expanded', 'true');
+        document.body.classList.add('no-scroll');
+        closeBtn.focus();
+      }
+      function close(returnFocus) {
+        sheet.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('no-scroll');
+        setTimeout(function () { sheet.hidden = true; }, 250);
+        if (returnFocus) btn.focus();
+      }
+      btn.addEventListener('click', open);
+      closeBtn.addEventListener('click', function () { close(true); });
+      sheet.addEventListener('click', function (e) { if (e.target.closest('a[href^="#"]')) close(false); });
+      document.addEventListener('keydown', function (e) {
+        if (sheet.hidden) return;
+        if (e.key === 'Escape') { close(true); return; }
+        if (e.key !== 'Tab') return;
+        var f = focusables(), first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      });
+      window.matchMedia('(min-width: 861px)').addEventListener('change', function (m) { if (m.matches && !sheet.hidden) close(false); });
+    })();
+  </script>
+  <script>
+    // Coreografía del hero: entrada suave y parallax ligero al hacer scroll. Sin librerías.
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var reveals = document.querySelectorAll('.reveal');
+      if (reduce || !('IntersectionObserver' in window)) {
+        reveals.forEach(function (el) { el.classList.add('is-in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -10% 0px' });
+      reveals.forEach(function (el) { io.observe(el); });
+
+      var live = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { e.target.classList.toggle('is-live', e.isIntersecting); });
+      }, { rootMargin: '80px 0px' });
+      document.querySelectorAll('[data-live]').forEach(function (el) { live.observe(el); });
+
+      var stage = document.querySelector('.stage');
+      if (!stage) return;
+      requestAnimationFrame(function () { stage.classList.add('is-in'); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var r = stage.getBoundingClientRect();
+        var vh = window.innerHeight || 1;
+        var p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+        stage.style.setProperty('--p', p.toFixed(3));
+      }
+      window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+      update();
+    })();
+    // Portada: carrusel con fundido lento; desplazamiento: imágenes que pasan de tintadas a nítidas y crecen.
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var slides = document.querySelectorAll('[data-slide]');
+      var dots = document.querySelectorAll('.cover__dot');
+      var current = 0, timer = null;
+      function show(i) {
+        current = (i + slides.length) % slides.length;
+        slides.forEach(function (s, k) { s.classList.toggle('is-active', k === current); });
+        dots.forEach(function (d, k) { d.setAttribute('aria-pressed', k === current ? 'true' : 'false'); });
+      }
+      function play() { if (!reduce && !timer) timer = setInterval(function () { show(current + 1); }, 6500); }
+      function stop() { clearInterval(timer); timer = null; }
+      dots.forEach(function (d, k) { d.addEventListener('click', function () { stop(); show(k); play(); }); });
+      document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else play(); });
+      play();
+
+      var fx = Array.prototype.slice.call(document.querySelectorAll('[data-fx]'));
+      if (reduce || !fx.length) return;
+      var active = new Set(), ticking = false;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) active.add(e.target); else active.delete(e.target); });
+        request();
+      }, { rootMargin: '20% 0px 20% 0px' });
+      fx.forEach(function (el) { io.observe(el); });
+      function update() {
+        ticking = false;
+        var vh = window.innerHeight || 1;
+        active.forEach(function (el) {
+          var r = el.getBoundingClientRect();
+          var v = Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.85)));
+          var py = ((r.top + r.height / 2) - vh / 2) / vh;
+          el.style.setProperty('--v', v.toFixed(3));
+          el.style.setProperty('--py', py.toFixed(3));
+          el.style.setProperty('--out', Math.min(1, Math.max(0, r.bottom / (vh * 0.45))).toFixed(3));
+        });
+      }
+      function request() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+      window.addEventListener('scroll', request, { passive: true });
+      window.addEventListener('resize', request);
+      fx.forEach(function (el) { el.style.setProperty('--v', '0'); });
+      request();
+    })();
+  </script>
+</body>
+</html>
